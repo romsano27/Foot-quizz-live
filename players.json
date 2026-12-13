@@ -1,0 +1,642 @@
+[
+  {
+    "name": "Deco",
+    "aliases": [],
+    "clues": [
+      "Né au Brésil",
+      "International portugais",
+      "Vainqueur de la Coupe UEFA 2003",
+      "Vainqueur de la C1 avec Porto et Barcelone",
+      "Milieu passé par Chelsea"
+    ]
+  },
+  {
+    "name": "Thierry Henry",
+    "aliases": [
+      "Henry"
+    ],
+    "clues": [
+      "Champion du monde 1998",
+      "Passé par la Juventus",
+      "Finaliste de la C1 en 2006",
+      "Vainqueur de la C1 avec Barcelone",
+      "Meilleur buteur historique d’Arsenal"
+    ]
+  },
+  {
+    "name": "Samuel Eto’o",
+    "aliases": [
+      "Eto’o"
+    ],
+    "clues": [
+      "Formé au Real Madrid",
+      "Champion olympique en 2000",
+      "Passé par Majorque",
+      "Triplés consécutifs avec Barcelone et Inter",
+      "Attaquant camerounais"
+    ]
+  },
+  {
+    "name": "Didier Drogba",
+    "aliases": [
+      "Drogba"
+    ],
+    "clues": [
+      "Passé par Le Mans",
+      "Passé par Guingamp",
+      "Finaliste de la Coupe UEFA 2004",
+      "Buteur en finale de C1 2012",
+      "Attaquant ivoirien de Chelsea"
+    ]
+  },
+  {
+    "name": "Zlatan Ibrahimović",
+    "aliases": [
+      "Ibrahimović"
+    ],
+    "clues": [
+      "Passé par Malmö",
+      "Champion avec les deux clubs de Milan",
+      "Passé par Ajax et Juventus",
+      "A joué au PSG et à Manchester United",
+      "Attaquant suédois"
+    ]
+  },
+  {
+    "name": "Andrea Pirlo",
+    "aliases": [
+      "Pirlo"
+    ],
+    "clues": [
+      "Passé par Brescia",
+      "A joué à l’Inter",
+      "Champion du monde 2006",
+      "Deux C1 avec Milan AC",
+      "Milieu italien de la Juventus"
+    ]
+  },
+  {
+    "name": "Xabi Alonso",
+    "aliases": [
+      "Alonso"
+    ],
+    "clues": [
+      "Formé à la Real Sociedad",
+      "Vainqueur de la C1 en 2005",
+      "Champion du monde 2010",
+      "Vainqueur de la C1 en 2014",
+      "Milieu espagnol passé par Liverpool et Bayern"
+    ]
+  },
+  {
+    "name": "David Villa",
+    "aliases": [
+      "Villa"
+    ],
+    "clues": [
+      "Passé par Saragosse",
+      "Meilleur buteur de l’Euro 2008",
+      "Champion du monde 2010",
+      "Buteur en finale de C1 2011",
+      "Attaquant espagnol passé par Valence et Barcelone"
+    ]
+  },
+  {
+    "name": "Fernando Torres",
+    "aliases": [
+      "Torres"
+    ],
+    "clues": [
+      "Formé à l’Atlético",
+      "Buteur en finale de l’Euro 2008",
+      "Champion du monde 2010",
+      "Vainqueur de la C1 2012",
+      "Attaquant espagnol de Liverpool et Chelsea"
+    ]
+  },
+  {
+    "name": "Arjen Robben",
+    "aliases": [
+      "Robben"
+    ],
+    "clues": [
+      "Passé par Groningen",
+      "Champion en Angleterre avec Chelsea",
+      "Passé par le Real Madrid",
+      "Buteur décisif en finale de C1 2013",
+      "Ailier néerlandais du Bayern"
+    ]
+  },
+  {
+    "name": "Franck Ribéry",
+    "aliases": [
+      "Ribéry"
+    ],
+    "clues": [
+      "Passé par Galatasaray",
+      "Finaliste du Mondial 2006",
+      "Passé par Marseille",
+      "Vainqueur de la C1 2013",
+      "Ailier français du Bayern"
+    ]
+  },
+  {
+    "name": "Luka Modrić",
+    "aliases": [
+      "Modrić"
+    ],
+    "clues": [
+      "Passé par le Dinamo Zagreb",
+      "A joué à Tottenham",
+      "Finaliste du Mondial 2018",
+      "Ballon d’or 2018",
+      "Milieu croate du Real Madrid"
+    ]
+  },
+  {
+    "name": "Toni Kroos",
+    "aliases": [
+      "Kroos"
+    ],
+    "clues": [
+      "Passé par Leverkusen en prêt",
+      "Champion du monde 2014",
+      "Vainqueur de la C1 avec Bayern",
+      "Arrivé au Real Madrid en 2014",
+      "Milieu allemand"
+    ]
+  },
+  {
+    "name": "Sergio Agüero",
+    "aliases": [
+      "Agüero"
+    ],
+    "clues": [
+      "Formé à Independiente",
+      "Champion olympique 2008",
+      "Vainqueur de la Ligue Europa 2010",
+      "Buteur décisif pour le titre anglais 2012",
+      "Attaquant argentin de Manchester City"
+    ]
+  },
+  {
+    "name": "David Silva",
+    "aliases": [
+      "Silva"
+    ],
+    "clues": [
+      "Passé par Eibar",
+      "Champion d’Europe 2008",
+      "Champion du monde 2010",
+      "A joué à Valence et à la Real Sociedad",
+      "Milieu espagnol de Manchester City"
+    ]
+  },
+  {
+    "name": "Yaya Touré",
+    "aliases": [
+      "Touré"
+    ],
+    "clues": [
+      "Passé par Olympiakos",
+      "Passé par Monaco",
+      "Vainqueur de la C1 2009",
+      "Champion d’Afrique 2015",
+      "Milieu ivoirien de Manchester City"
+    ]
+  },
+  {
+    "name": "Eden Hazard",
+    "aliases": [
+      "Hazard"
+    ],
+    "clues": [
+      "Champion de France 2011",
+      "Champion d’Angleterre 2015",
+      "Troisième du Mondial 2018",
+      "Arrivé au Real Madrid en 2019",
+      "Ailier belge de Lille et Chelsea"
+    ]
+  },
+  {
+    "name": "N’Golo Kanté",
+    "aliases": [
+      "Kanté"
+    ],
+    "clues": [
+      "Passé par Boulogne",
+      "Passé par Caen",
+      "Champion anglais 2016 et 2017",
+      "Champion du monde 2018",
+      "Milieu français de Leicester et Chelsea"
+    ]
+  },
+  {
+    "name": "Paul Pogba",
+    "aliases": [
+      "Pogba"
+    ],
+    "clues": [
+      "Formé notamment au Havre",
+      "Meilleur jeune du Mondial 2014",
+      "Finaliste de la C1 2015",
+      "Champion du monde 2018",
+      "Milieu français de Juventus et Manchester United"
+    ]
+  },
+  {
+    "name": "Antoine Griezmann",
+    "aliases": [
+      "Griezmann"
+    ],
+    "clues": [
+      "Formé à la Real Sociedad",
+      "Meilleur buteur de l’Euro 2016",
+      "Champion du monde 2018",
+      "Passé par Barcelone",
+      "Attaquant français de l’Atlético"
+    ]
+  },
+  {
+    "name": "Karim Benzema",
+    "aliases": [
+      "Benzema"
+    ],
+    "clues": [
+      "Champion de France avec Lyon",
+      "Arrivé en Espagne en 2009",
+      "Vainqueur de la Ligue des nations 2021",
+      "Ballon d’or 2022",
+      "Attaquant français du Real Madrid"
+    ]
+  },
+  {
+    "name": "Robert Lewandowski",
+    "aliases": [
+      "Lewandowski"
+    ],
+    "clues": [
+      "Passé par Lech Poznań",
+      "Finaliste de la C1 2013",
+      "Auteur de cinq buts en neuf minutes en Bundesliga",
+      "Vainqueur de la C1 2020",
+      "Attaquant polonais passé par Dortmund et Bayern"
+    ]
+  },
+  {
+    "name": "Mohamed Salah",
+    "aliases": [
+      "Salah"
+    ],
+    "clues": [
+      "Passé par Bâle",
+      "Passé par Fiorentina",
+      "Finaliste de la CAN 2017",
+      "Vainqueur de la C1 2019",
+      "Ailier égyptien de Liverpool"
+    ]
+  },
+  {
+    "name": "Sadio Mané",
+    "aliases": [
+      "Mané"
+    ],
+    "clues": [
+      "Passé par Metz",
+      "Passé par Salzbourg",
+      "Vainqueur de la C1 2019",
+      "Champion d’Afrique en 2022",
+      "Attaquant sénégalais de Liverpool"
+    ]
+  },
+  {
+    "name": "Virgil van Dijk",
+    "aliases": [
+      "Dijk"
+    ],
+    "clues": [
+      "Passé par Groningen",
+      "Passé par Celtic",
+      "Arrivé de Southampton en 2018",
+      "Deuxième du Ballon d’or 2019",
+      "Défenseur néerlandais de Liverpool"
+    ]
+  },
+  {
+    "name": "Kevin De Bruyne",
+    "aliases": [
+      "Bruyne"
+    ],
+    "clues": [
+      "Formé à Genk",
+      "Passé par Werder Brême",
+      "Passé par Wolfsburg",
+      "Vainqueur de la C1 2023",
+      "Milieu belge de Manchester City"
+    ]
+  },
+  {
+    "name": "Riyad Mahrez",
+    "aliases": [
+      "Mahrez"
+    ],
+    "clues": [
+      "Passé par Le Havre",
+      "Champion anglais 2016",
+      "Champion d’Afrique 2019",
+      "Vainqueur de la C1 2023",
+      "Ailier algérien de Leicester et City"
+    ]
+  },
+  {
+    "name": "Erling Haaland",
+    "aliases": [
+      "Haaland"
+    ],
+    "clues": [
+      "Passé par Bryne",
+      "Passé par Molde",
+      "Passé par Salzbourg",
+      "Vainqueur de la C1 2023",
+      "Attaquant norvégien de Dortmund et City"
+    ]
+  },
+  {
+    "name": "Harry Kane",
+    "aliases": [
+      "Kane"
+    ],
+    "clues": [
+      "Prêté à Leyton Orient",
+      "Prêté à Millwall",
+      "Meilleur buteur du Mondial 2018",
+      "Finaliste de la C1 2019",
+      "Attaquant anglais de Tottenham et Bayern"
+    ]
+  },
+  {
+    "name": "Son Heung-min",
+    "aliases": [
+      "Heung-min"
+    ],
+    "clues": [
+      "Passé par Hambourg",
+      "Passé par Leverkusen",
+      "Finaliste de la C1 2019",
+      "Co-meilleur buteur de Premier League 2022",
+      "Attaquant sud-coréen de Tottenham"
+    ]
+  },
+  {
+    "name": "Achraf Hakimi",
+    "aliases": [
+      "Hakimi"
+    ],
+    "clues": [
+      "Formé au Real Madrid",
+      "Passé par Dortmund",
+      "Champion italien 2021",
+      "Demi-finaliste du Mondial 2022",
+      "Latéral marocain du PSG"
+    ]
+  },
+  {
+    "name": "Ángel Di María",
+    "aliases": [
+      "María"
+    ],
+    "clues": [
+      "Passé par Rosario Central",
+      "Passé par Benfica",
+      "Buteur en finale olympique 2008",
+      "Buteur en finale du Mondial 2022",
+      "Ailier argentin passé par Real et PSG"
+    ]
+  },
+  {
+    "name": "Edinson Cavani",
+    "aliases": [
+      "Cavani"
+    ],
+    "clues": [
+      "Passé par Danubio",
+      "Passé par Palerme",
+      "Vainqueur de la Copa América 2011",
+      "Passé par Manchester United",
+      "Attaquant uruguayen de Naples et PSG"
+    ]
+  },
+  {
+    "name": "Luis Suárez",
+    "aliases": [
+      "Suárez"
+    ],
+    "clues": [
+      "Passé par Nacional",
+      "Passé par Groningen",
+      "Champion d’Amérique du Sud 2011",
+      "Vainqueur de la C1 2015",
+      "Attaquant uruguayen de Liverpool et Barcelone"
+    ]
+  },
+  {
+    "name": "Radamel Falcao",
+    "aliases": [
+      "Falcao"
+    ],
+    "clues": [
+      "Passé par River Plate",
+      "Vainqueur de la Ligue Europa 2011 et 2012",
+      "Passé par Manchester United et Chelsea",
+      "Champion de France 2017",
+      "Attaquant colombien de Porto et Monaco"
+    ]
+  },
+  {
+    "name": "James Rodríguez",
+    "aliases": [
+      "Rodríguez"
+    ],
+    "clues": [
+      "Passé par Banfield",
+      "Passé par Porto",
+      "Meilleur buteur du Mondial 2014",
+      "Passé par Bayern et Everton",
+      "Milieu colombien du Real Madrid"
+    ]
+  },
+  {
+    "name": "Gareth Bale",
+    "aliases": [
+      "Bale"
+    ],
+    "clues": [
+      "Formé à Southampton",
+      "J’ai commencé comme latéral gauche",
+      "Buteur en finale de C1 2014 et 2018",
+      "Demi-finaliste Euro 2016",
+      "Gallois de Tottenham et Real Madrid"
+    ]
+  },
+  {
+    "name": "Pepe",
+    "aliases": [],
+    "clues": [
+      "Né au Brésil",
+      "Passé par Marítimo",
+      "Champion d’Europe 2016",
+      "Trois C1 avec le Real Madrid",
+      "Défenseur international portugais"
+    ]
+  },
+  {
+    "name": "Sergio Ramos",
+    "aliases": [
+      "Ramos"
+    ],
+    "clues": [
+      "Formé à Séville",
+      "Champion du monde 2010",
+      "Buteur en finale de C1 2014",
+      "Passé par le PSG",
+      "Défenseur espagnol du Real Madrid"
+    ]
+  },
+  {
+    "name": "Gerard Piqué",
+    "aliases": [
+      "Piqué"
+    ],
+    "clues": [
+      "Passé par Saragosse en prêt",
+      "Vainqueur de la C1 2008",
+      "Champion du monde 2010",
+      "Champion d’Europe 2012",
+      "Défenseur espagnol de Barcelone"
+    ]
+  },
+  {
+    "name": "Carles Puyol",
+    "aliases": [
+      "Puyol"
+    ],
+    "clues": [
+      "Formé à Barcelone",
+      "Finaliste olympique 2000",
+      "Champion d’Europe 2008",
+      "Buteur en demi-finale du Mondial 2010",
+      "Défenseur et capitaine du Barça"
+    ]
+  },
+  {
+    "name": "Iker Casillas",
+    "aliases": [
+      "Casillas"
+    ],
+    "clues": [
+      "Formé au Real Madrid",
+      "Vainqueur de la C1 2000",
+      "Champion du monde 2010",
+      "Champion d’Europe 2008 et 2012",
+      "Gardien espagnol passé par Porto"
+    ]
+  },
+  {
+    "name": "Manuel Neuer",
+    "aliases": [
+      "Neuer"
+    ],
+    "clues": [
+      "Formé à Schalke",
+      "Vainqueur de la C1 2013",
+      "Champion du monde 2014",
+      "Vainqueur de la C1 2020",
+      "Gardien allemand du Bayern"
+    ]
+  },
+  {
+    "name": "Gianluigi Buffon",
+    "aliases": [
+      "Buffon"
+    ],
+    "clues": [
+      "Formé à Parme",
+      "Vainqueur de la Coupe UEFA 1999",
+      "Champion du monde 2006",
+      "Passé par le PSG",
+      "Gardien italien de la Juventus"
+    ]
+  },
+  {
+    "name": "Thibaut Courtois",
+    "aliases": [
+      "Courtois"
+    ],
+    "clues": [
+      "Formé à Genk",
+      "Champion espagnol 2014",
+      "Gant d’or du Mondial 2018",
+      "Vainqueur de la C1 2022",
+      "Gardien belge de Chelsea et Real Madrid"
+    ]
+  },
+  {
+    "name": "Petr Čech",
+    "aliases": [
+      "Čech"
+    ],
+    "clues": [
+      "Passé par Rennes",
+      "Champion anglais 2005",
+      "Vainqueur de la C1 2012",
+      "Passé par Arsenal",
+      "Gardien tchèque de Chelsea"
+    ]
+  },
+  {
+    "name": "Hugo Lloris",
+    "aliases": [
+      "Lloris"
+    ],
+    "clues": [
+      "Formé à Nice",
+      "Passé par Lyon",
+      "Finaliste de l’Euro 2016",
+      "Champion du monde 2018",
+      "Gardien français de Tottenham"
+    ]
+  },
+  {
+    "name": "Neymar",
+    "aliases": [],
+    "clues": [
+      "Formé à Santos",
+      "Vainqueur de la Libertadores 2011",
+      "Vainqueur de la C1 2015",
+      "Champion olympique 2016",
+      "Brésilien transféré au PSG en 2017"
+    ]
+  },
+  {
+    "name": "Ronaldinho",
+    "aliases": [],
+    "clues": [
+      "Formé à Grêmio",
+      "Champion du monde 2002",
+      "Ballon d’or 2005",
+      "Vainqueur de la C1 2006",
+      "Brésilien passé par PSG et Barcelone"
+    ]
+  },
+  {
+    "name": "Kaká",
+    "aliases": [],
+    "clues": [
+      "Formé à São Paulo",
+      "Champion du monde 2002",
+      "Vainqueur de la C1 2007",
+      "Ballon d’or 2007",
+      "Milieu brésilien de Milan et Real Madrid"
+    ]
+  }
+]

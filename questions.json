@@ -1,32 +1,2762 @@
 [
-[2,"Quel club a éliminé le Real Madrid en huitième de finale de Ligue des champions 2019 ?",["Ajax","Tottenham","Juventus","Manchester City"],0],
-[3,"Qui a terminé meilleur buteur de la Premier League 2015-2016 ?",["Jamie Vardy","Harry Kane","Sergio Agüero","Romelu Lukaku"],1],
-[1,"Quel pays a remporté la Coupe du monde 2006 ?",["France","Brésil","Allemagne","Italie"],3],
-[2,"De quel club provenait Bernardo Silva avant Manchester City en 2017 ?",["Benfica","Porto","Monaco","Sporting"],2],
-[3,"Qui a inscrit le but de la victoire de Liverpool contre Flamengo en finale du Mondial des clubs 2019 ?",["Sadio Mané","Roberto Firmino","Mohamed Salah","Divock Origi"],1],
-[2,"Qui a joué à Genk, Chelsea, Wolfsburg et Manchester City ?",["Kevin De Bruyne","Eden Hazard","Thorgan Hazard","Youri Tielemans"],0],
-[1,"Quel club a remporté la Ligue des champions 2005 ?",["Milan AC","Chelsea","Liverpool","Barcelone"],2],
-[3,"Quel joueur a remporté le Soulier d'or européen 2019-2020 ?",["Lewandowski","Cristiano Ronaldo","Messi","Ciro Immobile"],3],
-[2,"Quel pays a éliminé le Portugal en huitième de finale du Mondial 2018 ?",["Belgique","Uruguay","France","Argentine"],1],
-[3,"Qui a marqué pour Dortmund en finale de Ligue des champions 2013 ?",["Marco Reus","Robert Lewandowski","İlkay Gündoğan","Mario Götze"],2],
-[2,"Quel club a recruté João Félix en 2019 ?",["Atlético Madrid","Real Madrid","Chelsea","Manchester United"],0],
-[1,"Quel pays a remporté l'Euro 2004 ?",["Portugal","Grèce","Italie","République tchèque"],1],
-[3,"Qui a terminé meilleur buteur de la Coupe du monde 2014 ?",["Thomas Müller","Lionel Messi","Neymar","James Rodríguez"],3],
-[2,"Quel entraîneur dirigeait le PSG lors de la finale européenne de 2020 ?",["Unai Emery","Mauricio Pochettino","Thomas Tuchel","Laurent Blanc"],2],
-[3,"Quel joueur a marqué le but du 1-0 pour l'Argentine en finale de Copa América 2021 ?",["Ángel Di María","Lionel Messi","Lautaro Martínez","Rodrigo De Paul"],0],
-[2,"Quel club a remporté la Ligue Europa 2021 ?",["Manchester United","Villarreal","Séville","Arsenal"],1],
-[3,"Qui a terminé meilleur buteur de la Ligue des champions 2018-2019 ?",["Dušan Tadić","Sadio Mané","Lionel Messi","Cristiano Ronaldo"],2],
-[1,"Quel pays a accueilli la Coupe du monde 2010 ?",["Brésil","Afrique du Sud","Allemagne","Russie"],1],
-[2,"Quel club a recruté Ousmane Dembélé en provenance de Rennes en 2016 ?",["Barcelone","RB Leipzig","Bayern Munich","Dortmund"],3],
-[3,"Qui a inscrit le but victorieux en finale de Ligue Europa 2018 pour l'Atlético, c'est-à-dire le premier but du match ?",["Antoine Griezmann","Gabi","Diego Costa","Saúl"],0],
-[2,"Quel club a éliminé le Bayern en quart de finale de Ligue des champions 2022 ?",["Benfica","Villarreal","Liverpool","Chelsea"],1],
-[3,"Quel joueur a remporté le trophée du meilleur jeune du Mondial 2022 ?",["Jude Bellingham","Julián Álvarez","Enzo Fernández","Aurélien Tchouaméni"],2],
-[1,"Quel club a remporté la Ligue des champions 2004 ?",["Monaco","Porto","Milan AC","Juventus"],1],
-[2,"Quel club a recruté Romelu Lukaku en provenance d'Everton en 2017 ?",["Chelsea","Inter","Manchester United","Juventus"],2],
-[3,"Qui a marqué le premier but de la finale de Ligue des champions 2017 ?",["Cristiano Ronaldo","Mario Mandžukić","Casemiro","Marco Asensio"],0],
-[2,"Quel pays a éliminé l'Allemagne à l'Euro 2020 ?",["France","Angleterre","Italie","Espagne"],1],
-[3,"Quel gardien a remporté le Gant d'or du Mondial 2014 ?",["Keylor Navas","Sergio Romero","Manuel Neuer","Tim Howard"],2],
-[1,"Quel pays a remporté le Mondial 1994 ?",["Italie","Argentine","Allemagne","Brésil"],3],
-[2,"Quel club a recruté Kai Havertz en 2020 ?",["Chelsea","Arsenal","Bayern","Liverpool"],0],
-[3,"Quel joueur a marqué le seul but de la finale de Ligue des champions 2022 ?",["Karim Benzema","Vinícius Júnior","Rodrygo","Federico Valverde"],1]
+  [
+    2,
+    "Quel club a éliminé le Real Madrid en huitième de finale de Ligue des champions 2019 ?",
+    [
+      "Ajax",
+      "Tottenham",
+      "Juventus",
+      "Manchester City"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a terminé meilleur buteur de la Premier League 2015-2016 ?",
+    [
+      "Jamie Vardy",
+      "Harry Kane",
+      "Sergio Agüero",
+      "Romelu Lukaku"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    1,
+    "Quel pays a remporté la Coupe du monde 2006 ?",
+    [
+      "France",
+      "Brésil",
+      "Allemagne",
+      "Italie"
+    ],
+    3,
+    "Culture football"
+  ],
+  [
+    2,
+    "De quel club provenait Bernardo Silva avant Manchester City en 2017 ?",
+    [
+      "Benfica",
+      "Porto",
+      "Monaco",
+      "Sporting"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a inscrit le but de la victoire de Liverpool contre Flamengo en finale du Mondial des clubs 2019 ?",
+    [
+      "Sadio Mané",
+      "Roberto Firmino",
+      "Mohamed Salah",
+      "Divock Origi"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    2,
+    "Qui a joué à Genk, Chelsea, Wolfsburg et Manchester City ?",
+    [
+      "Kevin De Bruyne",
+      "Eden Hazard",
+      "Thorgan Hazard",
+      "Youri Tielemans"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    1,
+    "Quel club a remporté la Ligue des champions 2005 ?",
+    [
+      "Milan AC",
+      "Chelsea",
+      "Liverpool",
+      "Barcelone"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    3,
+    "Quel joueur a remporté le Soulier d'or européen 2019-2020 ?",
+    [
+      "Lewandowski",
+      "Cristiano Ronaldo",
+      "Messi",
+      "Ciro Immobile"
+    ],
+    3,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel pays a éliminé le Portugal en huitième de finale du Mondial 2018 ?",
+    [
+      "Belgique",
+      "Uruguay",
+      "France",
+      "Argentine"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a marqué pour Dortmund en finale de Ligue des champions 2013 ?",
+    [
+      "Marco Reus",
+      "Robert Lewandowski",
+      "İlkay Gündoğan",
+      "Mario Götze"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel club a recruté João Félix en 2019 ?",
+    [
+      "Atlético Madrid",
+      "Real Madrid",
+      "Chelsea",
+      "Manchester United"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    1,
+    "Quel pays a remporté l'Euro 2004 ?",
+    [
+      "Portugal",
+      "Grèce",
+      "Italie",
+      "République tchèque"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a terminé meilleur buteur de la Coupe du monde 2014 ?",
+    [
+      "Thomas Müller",
+      "Lionel Messi",
+      "Neymar",
+      "James Rodríguez"
+    ],
+    3,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel entraîneur dirigeait le PSG lors de la finale européenne de 2020 ?",
+    [
+      "Unai Emery",
+      "Mauricio Pochettino",
+      "Thomas Tuchel",
+      "Laurent Blanc"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    3,
+    "Quel joueur a marqué le but du 1-0 pour l'Argentine en finale de Copa América 2021 ?",
+    [
+      "Ángel Di María",
+      "Lionel Messi",
+      "Lautaro Martínez",
+      "Rodrigo De Paul"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel club a remporté la Ligue Europa 2021 ?",
+    [
+      "Manchester United",
+      "Villarreal",
+      "Séville",
+      "Arsenal"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a terminé meilleur buteur de la Ligue des champions 2018-2019 ?",
+    [
+      "Dušan Tadić",
+      "Sadio Mané",
+      "Lionel Messi",
+      "Cristiano Ronaldo"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    1,
+    "Quel pays a accueilli la Coupe du monde 2010 ?",
+    [
+      "Brésil",
+      "Afrique du Sud",
+      "Allemagne",
+      "Russie"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel club a recruté Ousmane Dembélé en provenance de Rennes en 2016 ?",
+    [
+      "Barcelone",
+      "RB Leipzig",
+      "Bayern Munich",
+      "Dortmund"
+    ],
+    3,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a inscrit le but victorieux en finale de Ligue Europa 2018 pour l'Atlético, c'est-à-dire le premier but du match ?",
+    [
+      "Antoine Griezmann",
+      "Gabi",
+      "Diego Costa",
+      "Saúl"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel club a éliminé le Bayern en quart de finale de Ligue des champions 2022 ?",
+    [
+      "Benfica",
+      "Villarreal",
+      "Liverpool",
+      "Chelsea"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    3,
+    "Quel joueur a remporté le trophée du meilleur jeune du Mondial 2022 ?",
+    [
+      "Jude Bellingham",
+      "Julián Álvarez",
+      "Enzo Fernández",
+      "Aurélien Tchouaméni"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    1,
+    "Quel club a remporté la Ligue des champions 2004 ?",
+    [
+      "Monaco",
+      "Porto",
+      "Milan AC",
+      "Juventus"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel club a recruté Romelu Lukaku en provenance d'Everton en 2017 ?",
+    [
+      "Chelsea",
+      "Inter",
+      "Manchester United",
+      "Juventus"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    3,
+    "Qui a marqué le premier but de la finale de Ligue des champions 2017 ?",
+    [
+      "Cristiano Ronaldo",
+      "Mario Mandžukić",
+      "Casemiro",
+      "Marco Asensio"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel pays a éliminé l'Allemagne à l'Euro 2020 ?",
+    [
+      "France",
+      "Angleterre",
+      "Italie",
+      "Espagne"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    3,
+    "Quel gardien a remporté le Gant d'or du Mondial 2014 ?",
+    [
+      "Keylor Navas",
+      "Sergio Romero",
+      "Manuel Neuer",
+      "Tim Howard"
+    ],
+    2,
+    "Culture football"
+  ],
+  [
+    1,
+    "Quel pays a remporté le Mondial 1994 ?",
+    [
+      "Italie",
+      "Argentine",
+      "Allemagne",
+      "Brésil"
+    ],
+    3,
+    "Culture football"
+  ],
+  [
+    2,
+    "Quel club a recruté Kai Havertz en 2020 ?",
+    [
+      "Chelsea",
+      "Arsenal",
+      "Bayern",
+      "Liverpool"
+    ],
+    0,
+    "Culture football"
+  ],
+  [
+    3,
+    "Quel joueur a marqué le seul but de la finale de Ligue des champions 2022 ?",
+    [
+      "Karim Benzema",
+      "Vinícius Júnior",
+      "Rodrygo",
+      "Federico Valverde"
+    ],
+    1,
+    "Culture football"
+  ],
+  [
+    2,
+    "De quel club venait Neymar lors de son arrivée à PSG en 2017 ?",
+    [
+      "Sporting",
+      "Ajax",
+      "Barcelone",
+      "Bayern Munich"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Neymar en provenance de Barcelone en 2017 ?",
+    [
+      "Tottenham",
+      "Benfica",
+      "Bayer Leverkusen",
+      "PSG"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Kylian Mbappé lors de son arrivée à PSG en 2017 ?",
+    [
+      "Atlético Madrid",
+      "Ajax",
+      "Monaco",
+      "Arsenal"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Kylian Mbappé en provenance de Monaco en 2017 ?",
+    [
+      "Chelsea",
+      "Real Madrid",
+      "PSG",
+      "Wolverhampton"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Mohamed Salah lors de son arrivée à Liverpool en 2017 ?",
+    [
+      "AS Rome",
+      "Ajax",
+      "Inter Milan",
+      "Schalke"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Mohamed Salah en provenance de AS Rome en 2017 ?",
+    [
+      "Inter Milan",
+      "Liverpool",
+      "Brighton",
+      "Leicester"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Sadio Mané lors de son arrivée à Liverpool en 2016 ?",
+    [
+      "Southampton",
+      "Barcelone",
+      "Atlético Madrid",
+      "Lyon"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Sadio Mané en provenance de Southampton en 2016 ?",
+    [
+      "Mönchengladbach",
+      "RB Leipzig",
+      "Arsenal",
+      "Liverpool"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Virgil van Dijk lors de son arrivée à Liverpool en 2018 ?",
+    [
+      "Racing Club",
+      "Southampton",
+      "Sporting",
+      "Inter Milan"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Virgil van Dijk en provenance de Southampton en 2018 ?",
+    [
+      "Atalanta",
+      "Liverpool",
+      "Arsenal",
+      "Wolverhampton"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Alisson Becker lors de son arrivée à Liverpool en 2018 ?",
+    [
+      "AS Rome",
+      "Manchester City",
+      "Everton",
+      "Bayer Leverkusen"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Alisson Becker en provenance de AS Rome en 2018 ?",
+    [
+      "Liverpool",
+      "Lille",
+      "Lyon",
+      "Cagliari"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Fabinho lors de son arrivée à Liverpool en 2018 ?",
+    [
+      "West Ham",
+      "Stuttgart",
+      "Tottenham",
+      "Monaco"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Fabinho en provenance de Monaco en 2018 ?",
+    [
+      "Liverpool",
+      "Everton",
+      "Racing Club",
+      "Brighton"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Diogo Jota lors de son arrivée à Liverpool en 2020 ?",
+    [
+      "Wolverhampton",
+      "Racing Club",
+      "Tottenham",
+      "Southampton"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Diogo Jota en provenance de Wolverhampton en 2020 ?",
+    [
+      "Liverpool",
+      "Arsenal",
+      "Aston Villa",
+      "Dortmund"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Darwin Núñez lors de son arrivée à Liverpool en 2022 ?",
+    [
+      "Rennes",
+      "Atalanta",
+      "Benfica",
+      "Dortmund"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Darwin Núñez en provenance de Benfica en 2022 ?",
+    [
+      "Stuttgart",
+      "Liverpool",
+      "Naples",
+      "Manchester United"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Luis Díaz lors de son arrivée à Liverpool en 2022 ?",
+    [
+      "Porto",
+      "Everton",
+      "Racing Club",
+      "Real Madrid"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Luis Díaz en provenance de Porto en 2022 ?",
+    [
+      "Manchester City",
+      "Lille",
+      "Liverpool",
+      "Schalke"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Erling Haaland lors de son arrivée à Manchester City en 2022 ?",
+    [
+      "Bayer Leverkusen",
+      "Dortmund",
+      "Aston Villa",
+      "Atlético Madrid"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Erling Haaland en provenance de Dortmund en 2022 ?",
+    [
+      "Shakhtar Donetsk",
+      "Monaco",
+      "Tottenham",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Jack Grealish lors de son arrivée à Manchester City en 2021 ?",
+    [
+      "Shakhtar Donetsk",
+      "Aston Villa",
+      "RB Leipzig",
+      "Naples"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Jack Grealish en provenance de Aston Villa en 2021 ?",
+    [
+      "Manchester City",
+      "Tottenham",
+      "Racing Club",
+      "Bayern Munich"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Rodri lors de son arrivée à Manchester City en 2019 ?",
+    [
+      "Juventus",
+      "Atlético Madrid",
+      "Monaco",
+      "Bayern Munich"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Rodri en provenance de Atlético Madrid en 2019 ?",
+    [
+      "Chelsea",
+      "Fiorentina",
+      "Porto",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Rúben Dias lors de son arrivée à Manchester City en 2020 ?",
+    [
+      "Porto",
+      "Shakhtar Donetsk",
+      "Benfica",
+      "Sporting"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Rúben Dias en provenance de Benfica en 2020 ?",
+    [
+      "RB Leipzig",
+      "Cagliari",
+      "Racing Club",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Riyad Mahrez lors de son arrivée à Manchester City en 2018 ?",
+    [
+      "Bayer Leverkusen",
+      "Leicester",
+      "Palerme",
+      "Ajax"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Riyad Mahrez en provenance de Leicester en 2018 ?",
+    [
+      "Everton",
+      "Aston Villa",
+      "Rennes",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Joško Gvardiol lors de son arrivée à Manchester City en 2023 ?",
+    [
+      "RB Leipzig",
+      "Bayern Munich",
+      "Racing Club",
+      "Atalanta"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Joško Gvardiol en provenance de RB Leipzig en 2023 ?",
+    [
+      "Real Madrid",
+      "Brighton",
+      "Manchester City",
+      "Fenerbahçe"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Mateo Kovačić lors de son arrivée à Manchester City en 2023 ?",
+    [
+      "Chelsea",
+      "Manchester United",
+      "Wolverhampton",
+      "Las Palmas"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Mateo Kovačić en provenance de Chelsea en 2023 ?",
+    [
+      "Fenerbahçe",
+      "Everton",
+      "Bayer Leverkusen",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Jude Bellingham lors de son arrivée à Real Madrid en 2023 ?",
+    [
+      "Everton",
+      "Racing Club",
+      "Dortmund",
+      "Schalke"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Jude Bellingham en provenance de Dortmund en 2023 ?",
+    [
+      "Aston Villa",
+      "Sporting",
+      "Real Madrid",
+      "Wolverhampton"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Aurélien Tchouaméni lors de son arrivée à Real Madrid en 2022 ?",
+    [
+      "Monaco",
+      "Atalanta",
+      "Palerme",
+      "Leeds"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Aurélien Tchouaméni en provenance de Monaco en 2022 ?",
+    [
+      "RB Leipzig",
+      "Dinamo Batoumi",
+      "Real Madrid",
+      "Bayern Munich"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Eduardo Camavinga lors de son arrivée à Real Madrid en 2021 ?",
+    [
+      "Barcelone",
+      "Manchester City",
+      "Chelsea",
+      "Rennes"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Eduardo Camavinga en provenance de Rennes en 2021 ?",
+    [
+      "Leicester",
+      "Real Madrid",
+      "Manchester United",
+      "Manchester City"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Eden Hazard lors de son arrivée à Real Madrid en 2019 ?",
+    [
+      "Barcelone",
+      "Stuttgart",
+      "Tottenham",
+      "Chelsea"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Eden Hazard en provenance de Chelsea en 2019 ?",
+    [
+      "Real Madrid",
+      "Dinamo Batoumi",
+      "Fenerbahçe",
+      "Barcelone"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Thibaut Courtois lors de son arrivée à Real Madrid en 2018 ?",
+    [
+      "Cagliari",
+      "Chelsea",
+      "Bayern Munich",
+      "Milan AC"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Thibaut Courtois en provenance de Chelsea en 2018 ?",
+    [
+      "Atalanta",
+      "Monaco",
+      "Racing Club",
+      "Real Madrid"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Toni Kroos lors de son arrivée à Real Madrid en 2014 ?",
+    [
+      "Bayern Munich",
+      "Fenerbahçe",
+      "Atlético Madrid",
+      "Cagliari"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Toni Kroos en provenance de Bayern Munich en 2014 ?",
+    [
+      "Manchester City",
+      "Real Madrid",
+      "Aston Villa",
+      "Dortmund"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Luka Modrić lors de son arrivée à Real Madrid en 2012 ?",
+    [
+      "Tottenham",
+      "Monaco",
+      "Liverpool",
+      "Fenerbahçe"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Luka Modrić en provenance de Tottenham en 2012 ?",
+    [
+      "Inter Milan",
+      "Chelsea",
+      "Real Madrid",
+      "Benfica"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Gareth Bale lors de son arrivée à Real Madrid en 2013 ?",
+    [
+      "Las Palmas",
+      "Tottenham",
+      "Aston Villa",
+      "Rennes"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Gareth Bale en provenance de Tottenham en 2013 ?",
+    [
+      "Atlético Madrid",
+      "PSG",
+      "Real Madrid",
+      "Aston Villa"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait James Rodríguez lors de son arrivée à Real Madrid en 2014 ?",
+    [
+      "Tottenham",
+      "Lyon",
+      "Everton",
+      "Monaco"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté James Rodríguez en provenance de Monaco en 2014 ?",
+    [
+      "Arsenal",
+      "Shakhtar Donetsk",
+      "Schalke",
+      "Real Madrid"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Antoine Griezmann lors de son arrivée à Barcelone en 2019 ?",
+    [
+      "Séville",
+      "Inter Milan",
+      "Atlético Madrid",
+      "Everton"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Antoine Griezmann en provenance de Atlético Madrid en 2019 ?",
+    [
+      "Barcelone",
+      "Séville",
+      "Manchester United",
+      "Brighton"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Frenkie de Jong lors de son arrivée à Barcelone en 2019 ?",
+    [
+      "Atlético Madrid",
+      "AS Rome",
+      "Naples",
+      "Ajax"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Frenkie de Jong en provenance de Ajax en 2019 ?",
+    [
+      "Porto",
+      "Brighton",
+      "Barcelone",
+      "Inter Milan"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Pedri lors de son arrivée à Barcelone en 2020 ?",
+    [
+      "Las Palmas",
+      "Lyon",
+      "Juventus",
+      "Cagliari"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Pedri en provenance de Las Palmas en 2020 ?",
+    [
+      "RB Leipzig",
+      "Southampton",
+      "Stuttgart",
+      "Barcelone"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Robert Lewandowski lors de son arrivée à Barcelone en 2022 ?",
+    [
+      "Séville",
+      "Brighton",
+      "Bayern Munich",
+      "Bayer Leverkusen"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Robert Lewandowski en provenance de Bayern Munich en 2022 ?",
+    [
+      "Real Madrid",
+      "Barcelone",
+      "Juventus",
+      "Cagliari"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Raphinha lors de son arrivée à Barcelone en 2022 ?",
+    [
+      "Leeds",
+      "Wolverhampton",
+      "Dortmund",
+      "Lille"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Raphinha en provenance de Leeds en 2022 ?",
+    [
+      "Aston Villa",
+      "Barcelone",
+      "Fiorentina",
+      "Atlético Madrid"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Ousmane Dembélé lors de son arrivée à Barcelone en 2017 ?",
+    [
+      "Benfica",
+      "AS Rome",
+      "Dortmund",
+      "Lille"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Ousmane Dembélé en provenance de Dortmund en 2017 ?",
+    [
+      "Real Madrid",
+      "Wolverhampton",
+      "Monaco",
+      "Barcelone"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Philippe Coutinho lors de son arrivée à Barcelone en 2018 ?",
+    [
+      "Brighton",
+      "Racing Club",
+      "West Ham",
+      "Liverpool"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Philippe Coutinho en provenance de Liverpool en 2018 ?",
+    [
+      "Arsenal",
+      "Barcelone",
+      "Monaco",
+      "Benfica"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Luis Suárez lors de son arrivée à Barcelone en 2014 ?",
+    [
+      "Tottenham",
+      "Liverpool",
+      "Dortmund",
+      "Lille"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Luis Suárez en provenance de Liverpool en 2014 ?",
+    [
+      "Milan AC",
+      "Real Madrid",
+      "Barcelone",
+      "Lille"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Ivan Rakitić lors de son arrivée à Barcelone en 2014 ?",
+    [
+      "Séville",
+      "Ajax",
+      "Manchester United",
+      "Chelsea"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Ivan Rakitić en provenance de Séville en 2014 ?",
+    [
+      "Manchester United",
+      "Fenerbahçe",
+      "Barcelone",
+      "Stuttgart"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Harry Kane lors de son arrivée à Bayern Munich en 2023 ?",
+    [
+      "Arsenal",
+      "Naples",
+      "Tottenham",
+      "Lyon"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Harry Kane en provenance de Tottenham en 2023 ?",
+    [
+      "Everton",
+      "Las Palmas",
+      "Bayern Munich",
+      "Lille"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Sadio Mané lors de son arrivée à Bayern Munich en 2022 ?",
+    [
+      "Inter Milan",
+      "Leicester",
+      "Manchester United",
+      "Liverpool"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Sadio Mané en provenance de Liverpool en 2022 ?",
+    [
+      "Stuttgart",
+      "Manchester United",
+      "Bayern Munich",
+      "Porto"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Matthijs de Ligt lors de son arrivée à Bayern Munich en 2022 ?",
+    [
+      "Fiorentina",
+      "Schalke",
+      "Juventus",
+      "Chelsea"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Matthijs de Ligt en provenance de Juventus en 2022 ?",
+    [
+      "Liverpool",
+      "Bayern Munich",
+      "Shakhtar Donetsk",
+      "Monaco"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Dayot Upamecano lors de son arrivée à Bayern Munich en 2021 ?",
+    [
+      "Dinamo Batoumi",
+      "Lyon",
+      "RB Leipzig",
+      "Rennes"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Dayot Upamecano en provenance de RB Leipzig en 2021 ?",
+    [
+      "Bayern Munich",
+      "Porto",
+      "Racing Club",
+      "AS Rome"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Leroy Sané lors de son arrivée à Bayern Munich en 2020 ?",
+    [
+      "Atalanta",
+      "Manchester City",
+      "Leicester",
+      "Séville"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Leroy Sané en provenance de Manchester City en 2020 ?",
+    [
+      "Bayern Munich",
+      "Porto",
+      "Las Palmas",
+      "Séville"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Lucas Hernández lors de son arrivée à Bayern Munich en 2019 ?",
+    [
+      "Las Palmas",
+      "Real Madrid",
+      "Atlético Madrid",
+      "West Ham"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Lucas Hernández en provenance de Atlético Madrid en 2019 ?",
+    [
+      "Bayern Munich",
+      "Tottenham",
+      "Manchester City",
+      "Séville"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Benjamin Pavard lors de son arrivée à Bayern Munich en 2019 ?",
+    [
+      "AS Rome",
+      "Stuttgart",
+      "Manchester City",
+      "Racing Club"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Benjamin Pavard en provenance de Stuttgart en 2019 ?",
+    [
+      "Bayern Munich",
+      "Schalke",
+      "Milan AC",
+      "Rennes"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Leon Goretzka lors de son arrivée à Bayern Munich en 2018 ?",
+    [
+      "Monaco",
+      "Schalke",
+      "Tottenham",
+      "Dortmund"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Leon Goretzka en provenance de Schalke en 2018 ?",
+    [
+      "Séville",
+      "Juventus",
+      "Bayern Munich",
+      "Atlético Madrid"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Joshua Kimmich lors de son arrivée à Bayern Munich en 2015 ?",
+    [
+      "Everton",
+      "Las Palmas",
+      "Stuttgart",
+      "Tottenham"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Joshua Kimmich en provenance de Stuttgart en 2015 ?",
+    [
+      "Naples",
+      "Fenerbahçe",
+      "Arsenal",
+      "Bayern Munich"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Achraf Hakimi lors de son arrivée à PSG en 2021 ?",
+    [
+      "Inter Milan",
+      "Rennes",
+      "Sporting",
+      "Chelsea"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Achraf Hakimi en provenance de Inter Milan en 2021 ?",
+    [
+      "Benfica",
+      "Everton",
+      "Stuttgart",
+      "PSG"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Gianluigi Donnarumma lors de son arrivée à PSG en 2021 ?",
+    [
+      "Dortmund",
+      "Cagliari",
+      "Milan AC",
+      "West Ham"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Gianluigi Donnarumma en provenance de Milan AC en 2021 ?",
+    [
+      "PSG",
+      "Bayer Leverkusen",
+      "Mönchengladbach",
+      "Bayern Munich"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Lionel Messi lors de son arrivée à PSG en 2021 ?",
+    [
+      "Barcelone",
+      "Monaco",
+      "Southampton",
+      "Porto"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Lionel Messi en provenance de Barcelone en 2021 ?",
+    [
+      "Monaco",
+      "Cagliari",
+      "PSG",
+      "Naples"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Sergio Ramos lors de son arrivée à PSG en 2021 ?",
+    [
+      "Real Madrid",
+      "Naples",
+      "Sporting",
+      "Porto"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Sergio Ramos en provenance de Real Madrid en 2021 ?",
+    [
+      "PSG",
+      "Wolverhampton",
+      "Inter Milan",
+      "Atalanta"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Vitinha lors de son arrivée à PSG en 2022 ?",
+    [
+      "Atlético Madrid",
+      "Racing Club",
+      "Porto",
+      "Las Palmas"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Vitinha en provenance de Porto en 2022 ?",
+    [
+      "West Ham",
+      "Benfica",
+      "PSG",
+      "Liverpool"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Nuno Mendes lors de son arrivée à PSG en 2021 ?",
+    [
+      "Leeds",
+      "Sporting",
+      "Manchester City",
+      "RB Leipzig"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Nuno Mendes en provenance de Sporting en 2021 ?",
+    [
+      "Liverpool",
+      "Dinamo Batoumi",
+      "Manchester City",
+      "PSG"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Bradley Barcola lors de son arrivée à PSG en 2023 ?",
+    [
+      "Lyon",
+      "Leicester",
+      "Naples",
+      "AS Rome"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Bradley Barcola en provenance de Lyon en 2023 ?",
+    [
+      "Shakhtar Donetsk",
+      "Racing Club",
+      "PSG",
+      "Dortmund"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Ousmane Dembélé lors de son arrivée à PSG en 2023 ?",
+    [
+      "Barcelone",
+      "Palerme",
+      "Milan AC",
+      "Ajax"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Ousmane Dembélé en provenance de Barcelone en 2023 ?",
+    [
+      "Mönchengladbach",
+      "Benfica",
+      "Cagliari",
+      "PSG"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Declan Rice lors de son arrivée à Arsenal en 2023 ?",
+    [
+      "Sporting",
+      "West Ham",
+      "Milan AC",
+      "Barcelone"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Declan Rice en provenance de West Ham en 2023 ?",
+    [
+      "Lyon",
+      "Atalanta",
+      "Arsenal",
+      "Fiorentina"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Kai Havertz lors de son arrivée à Arsenal en 2023 ?",
+    [
+      "Chelsea",
+      "Manchester City",
+      "Leicester",
+      "Lille"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Kai Havertz en provenance de Chelsea en 2023 ?",
+    [
+      "PSG",
+      "Ajax",
+      "Barcelone",
+      "Arsenal"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Gabriel Jesus lors de son arrivée à Arsenal en 2022 ?",
+    [
+      "Stuttgart",
+      "Atlético Madrid",
+      "Aston Villa",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Gabriel Jesus en provenance de Manchester City en 2022 ?",
+    [
+      "Southampton",
+      "Brighton",
+      "Arsenal",
+      "Ajax"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Thomas Partey lors de son arrivée à Arsenal en 2020 ?",
+    [
+      "Atlético Madrid",
+      "Benfica",
+      "Rennes",
+      "Séville"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Thomas Partey en provenance de Atlético Madrid en 2020 ?",
+    [
+      "Chelsea",
+      "Lyon",
+      "Shakhtar Donetsk",
+      "Arsenal"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Nicolas Pépé lors de son arrivée à Arsenal en 2019 ?",
+    [
+      "Lille",
+      "Bayer Leverkusen",
+      "Ajax",
+      "Schalke"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Nicolas Pépé en provenance de Lille en 2019 ?",
+    [
+      "Manchester United",
+      "Dinamo Batoumi",
+      "Wolverhampton",
+      "Arsenal"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Pierre-Emerick Aubameyang lors de son arrivée à Arsenal en 2018 ?",
+    [
+      "Bayer Leverkusen",
+      "Leeds",
+      "West Ham",
+      "Dortmund"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Pierre-Emerick Aubameyang en provenance de Dortmund en 2018 ?",
+    [
+      "Monaco",
+      "Liverpool",
+      "Arsenal",
+      "Racing Club"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Alexandre Lacazette lors de son arrivée à Arsenal en 2017 ?",
+    [
+      "Palerme",
+      "Milan AC",
+      "AS Rome",
+      "Lyon"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Alexandre Lacazette en provenance de Lyon en 2017 ?",
+    [
+      "Naples",
+      "Arsenal",
+      "Wolverhampton",
+      "Sporting"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Mesut Özil lors de son arrivée à Arsenal en 2013 ?",
+    [
+      "Real Madrid",
+      "Stuttgart",
+      "Porto",
+      "Inter Milan"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Mesut Özil en provenance de Real Madrid en 2013 ?",
+    [
+      "Inter Milan",
+      "Leeds",
+      "Arsenal",
+      "Schalke"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Bruno Fernandes lors de son arrivée à Manchester United en 2020 ?",
+    [
+      "Everton",
+      "Sporting",
+      "Monaco",
+      "Mönchengladbach"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Bruno Fernandes en provenance de Sporting en 2020 ?",
+    [
+      "Las Palmas",
+      "PSG",
+      "Manchester United",
+      "Cagliari"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Harry Maguire lors de son arrivée à Manchester United en 2019 ?",
+    [
+      "Fenerbahçe",
+      "Leicester",
+      "Fiorentina",
+      "Leeds"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Harry Maguire en provenance de Leicester en 2019 ?",
+    [
+      "Manchester United",
+      "Atlético Madrid",
+      "Chelsea",
+      "RB Leipzig"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Jadon Sancho lors de son arrivée à Manchester United en 2021 ?",
+    [
+      "Dortmund",
+      "Palerme",
+      "Real Madrid",
+      "Fenerbahçe"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Jadon Sancho en provenance de Dortmund en 2021 ?",
+    [
+      "Atlético Madrid",
+      "Mönchengladbach",
+      "Manchester United",
+      "Ajax"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Raphaël Varane lors de son arrivée à Manchester United en 2021 ?",
+    [
+      "Real Madrid",
+      "Juventus",
+      "West Ham",
+      "Everton"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Raphaël Varane en provenance de Real Madrid en 2021 ?",
+    [
+      "Manchester United",
+      "Milan AC",
+      "Leeds",
+      "Racing Club"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Casemiro lors de son arrivée à Manchester United en 2022 ?",
+    [
+      "Fenerbahçe",
+      "Juventus",
+      "Real Madrid",
+      "Fiorentina"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Casemiro en provenance de Real Madrid en 2022 ?",
+    [
+      "RB Leipzig",
+      "Bayer Leverkusen",
+      "Manchester United",
+      "Las Palmas"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Antony lors de son arrivée à Manchester United en 2022 ?",
+    [
+      "PSG",
+      "Schalke",
+      "Ajax",
+      "Inter Milan"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Antony en provenance de Ajax en 2022 ?",
+    [
+      "Everton",
+      "Manchester United",
+      "Liverpool",
+      "Juventus"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Lisandro Martínez lors de son arrivée à Manchester United en 2022 ?",
+    [
+      "Wolverhampton",
+      "Benfica",
+      "Ajax",
+      "Racing Club"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Lisandro Martínez en provenance de Ajax en 2022 ?",
+    [
+      "Manchester United",
+      "West Ham",
+      "Juventus",
+      "Real Madrid"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Rasmus Højlund lors de son arrivée à Manchester United en 2023 ?",
+    [
+      "Atalanta",
+      "Rennes",
+      "Bayer Leverkusen",
+      "AS Rome"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Rasmus Højlund en provenance de Atalanta en 2023 ?",
+    [
+      "Chelsea",
+      "Leicester",
+      "Mönchengladbach",
+      "Manchester United"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Mason Mount lors de son arrivée à Manchester United en 2023 ?",
+    [
+      "Bayer Leverkusen",
+      "Atalanta",
+      "Chelsea",
+      "Manchester City"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Mason Mount en provenance de Chelsea en 2023 ?",
+    [
+      "Benfica",
+      "Rennes",
+      "Las Palmas",
+      "Manchester United"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Paul Pogba lors de son arrivée à Manchester United en 2016 ?",
+    [
+      "Juventus",
+      "Shakhtar Donetsk",
+      "Milan AC",
+      "Real Madrid"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Paul Pogba en provenance de Juventus en 2016 ?",
+    [
+      "Las Palmas",
+      "Manchester United",
+      "Mönchengladbach",
+      "Schalke"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Romelu Lukaku lors de son arrivée à Manchester United en 2017 ?",
+    [
+      "Barcelone",
+      "Everton",
+      "Dinamo Batoumi",
+      "Southampton"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Romelu Lukaku en provenance de Everton en 2017 ?",
+    [
+      "Brighton",
+      "Fenerbahçe",
+      "Cagliari",
+      "Manchester United"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Enzo Fernández lors de son arrivée à Chelsea en 2023 ?",
+    [
+      "Mönchengladbach",
+      "Benfica",
+      "Milan AC",
+      "West Ham"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Enzo Fernández en provenance de Benfica en 2023 ?",
+    [
+      "Chelsea",
+      "Fenerbahçe",
+      "Wolverhampton",
+      "Las Palmas"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Moisés Caicedo lors de son arrivée à Chelsea en 2023 ?",
+    [
+      "Atalanta",
+      "Brighton",
+      "Fenerbahçe",
+      "Tottenham"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Moisés Caicedo en provenance de Brighton en 2023 ?",
+    [
+      "Racing Club",
+      "Chelsea",
+      "Bayer Leverkusen",
+      "Monaco"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Cole Palmer lors de son arrivée à Chelsea en 2023 ?",
+    [
+      "Benfica",
+      "Inter Milan",
+      "Atalanta",
+      "Manchester City"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Cole Palmer en provenance de Manchester City en 2023 ?",
+    [
+      "Rennes",
+      "Shakhtar Donetsk",
+      "Chelsea",
+      "Juventus"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Mykhailo Mudryk lors de son arrivée à Chelsea en 2023 ?",
+    [
+      "Shakhtar Donetsk",
+      "West Ham",
+      "Manchester City",
+      "Las Palmas"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Mykhailo Mudryk en provenance de Shakhtar Donetsk en 2023 ?",
+    [
+      "Schalke",
+      "Atlético Madrid",
+      "Monaco",
+      "Chelsea"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Timo Werner lors de son arrivée à Chelsea en 2020 ?",
+    [
+      "Shakhtar Donetsk",
+      "Fiorentina",
+      "Ajax",
+      "RB Leipzig"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Timo Werner en provenance de RB Leipzig en 2020 ?",
+    [
+      "Inter Milan",
+      "Tottenham",
+      "Rennes",
+      "Chelsea"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Hakim Ziyech lors de son arrivée à Chelsea en 2020 ?",
+    [
+      "Mönchengladbach",
+      "RB Leipzig",
+      "Ajax",
+      "Stuttgart"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Hakim Ziyech en provenance de Ajax en 2020 ?",
+    [
+      "Chelsea",
+      "Palerme",
+      "Sporting",
+      "Barcelone"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Christian Pulisic lors de son arrivée à Chelsea en 2019 ?",
+    [
+      "Leicester",
+      "Lille",
+      "Séville",
+      "Dortmund"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Christian Pulisic en provenance de Dortmund en 2019 ?",
+    [
+      "Chelsea",
+      "Milan AC",
+      "Palerme",
+      "West Ham"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait N'Golo Kanté lors de son arrivée à Chelsea en 2016 ?",
+    [
+      "Naples",
+      "Arsenal",
+      "Real Madrid",
+      "Leicester"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté N'Golo Kanté en provenance de Leicester en 2016 ?",
+    [
+      "Manchester United",
+      "Leeds",
+      "Bayer Leverkusen",
+      "Chelsea"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Diego Costa lors de son arrivée à Chelsea en 2014 ?",
+    [
+      "Atlético Madrid",
+      "Milan AC",
+      "Dortmund",
+      "Aston Villa"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Diego Costa en provenance de Atlético Madrid en 2014 ?",
+    [
+      "Mönchengladbach",
+      "Chelsea",
+      "Aston Villa",
+      "Sporting"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Cesc Fàbregas lors de son arrivée à Chelsea en 2014 ?",
+    [
+      "Las Palmas",
+      "Mönchengladbach",
+      "Barcelone",
+      "West Ham"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Cesc Fàbregas en provenance de Barcelone en 2014 ?",
+    [
+      "Shakhtar Donetsk",
+      "Chelsea",
+      "Fiorentina",
+      "Sporting"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Cristiano Ronaldo lors de son arrivée à Juventus en 2018 ?",
+    [
+      "Manchester United",
+      "Atlético Madrid",
+      "Real Madrid",
+      "Racing Club"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Cristiano Ronaldo en provenance de Real Madrid en 2018 ?",
+    [
+      "Juventus",
+      "Bayer Leverkusen",
+      "Stuttgart",
+      "Benfica"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Dušan Vlahović lors de son arrivée à Juventus en 2022 ?",
+    [
+      "Fiorentina",
+      "Wolverhampton",
+      "Porto",
+      "Inter Milan"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Dušan Vlahović en provenance de Fiorentina en 2022 ?",
+    [
+      "Naples",
+      "Juventus",
+      "Real Madrid",
+      "Everton"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Gonzalo Higuaín lors de son arrivée à Juventus en 2016 ?",
+    [
+      "Bayern Munich",
+      "Porto",
+      "Shakhtar Donetsk",
+      "Naples"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Gonzalo Higuaín en provenance de Naples en 2016 ?",
+    [
+      "Fiorentina",
+      "Porto",
+      "Leicester",
+      "Juventus"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Paulo Dybala lors de son arrivée à Juventus en 2015 ?",
+    [
+      "Palerme",
+      "Séville",
+      "PSG",
+      "Schalke"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Paulo Dybala en provenance de Palerme en 2015 ?",
+    [
+      "Juventus",
+      "Leicester",
+      "Lille",
+      "Real Madrid"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Miralem Pjanić lors de son arrivée à Juventus en 2016 ?",
+    [
+      "West Ham",
+      "Dinamo Batoumi",
+      "AS Rome",
+      "Fenerbahçe"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Miralem Pjanić en provenance de AS Rome en 2016 ?",
+    [
+      "Leicester",
+      "Juventus",
+      "Aston Villa",
+      "PSG"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Romelu Lukaku lors de son arrivée à Inter Milan en 2019 ?",
+    [
+      "Bayern Munich",
+      "Palerme",
+      "Manchester United",
+      "Arsenal"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Romelu Lukaku en provenance de Manchester United en 2019 ?",
+    [
+      "Barcelone",
+      "Naples",
+      "RB Leipzig",
+      "Inter Milan"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Lautaro Martínez lors de son arrivée à Inter Milan en 2018 ?",
+    [
+      "Benfica",
+      "Stuttgart",
+      "Manchester United",
+      "Racing Club"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Lautaro Martínez en provenance de Racing Club en 2018 ?",
+    [
+      "Leicester",
+      "Inter Milan",
+      "Southampton",
+      "West Ham"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Nicolò Barella lors de son arrivée à Inter Milan en 2019 ?",
+    [
+      "Cagliari",
+      "Tottenham",
+      "Lille",
+      "Racing Club"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Nicolò Barella en provenance de Cagliari en 2019 ?",
+    [
+      "Arsenal",
+      "Racing Club",
+      "Southampton",
+      "Inter Milan"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Hakan Çalhanoğlu lors de son arrivée à Inter Milan en 2021 ?",
+    [
+      "Dortmund",
+      "Monaco",
+      "Atlético Madrid",
+      "Milan AC"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Hakan Çalhanoğlu en provenance de Milan AC en 2021 ?",
+    [
+      "Mönchengladbach",
+      "West Ham",
+      "Inter Milan",
+      "Brighton"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Marcus Thuram lors de son arrivée à Inter Milan en 2023 ?",
+    [
+      "Mönchengladbach",
+      "Juventus",
+      "Leeds",
+      "Aston Villa"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Marcus Thuram en provenance de Mönchengladbach en 2023 ?",
+    [
+      "Benfica",
+      "Inter Milan",
+      "Everton",
+      "RB Leipzig"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Rafael Leão lors de son arrivée à Milan AC en 2019 ?",
+    [
+      "Brighton",
+      "Lille",
+      "Cagliari",
+      "Atlético Madrid"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Rafael Leão en provenance de Lille en 2019 ?",
+    [
+      "Milan AC",
+      "Schalke",
+      "Benfica",
+      "Palerme"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Theo Hernández lors de son arrivée à Milan AC en 2019 ?",
+    [
+      "Séville",
+      "Fenerbahçe",
+      "Mönchengladbach",
+      "Real Madrid"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Theo Hernández en provenance de Real Madrid en 2019 ?",
+    [
+      "Brighton",
+      "RB Leipzig",
+      "Tottenham",
+      "Milan AC"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Mike Maignan lors de son arrivée à Milan AC en 2021 ?",
+    [
+      "Lille",
+      "Schalke",
+      "Juventus",
+      "Sporting"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Mike Maignan en provenance de Lille en 2021 ?",
+    [
+      "Juventus",
+      "Milan AC",
+      "Naples",
+      "Chelsea"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Victor Osimhen lors de son arrivée à Naples en 2020 ?",
+    [
+      "Lille",
+      "Everton",
+      "Rennes",
+      "Lyon"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Victor Osimhen en provenance de Lille en 2020 ?",
+    [
+      "Inter Milan",
+      "Naples",
+      "West Ham",
+      "Ajax"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Khvicha Kvaratskhelia lors de son arrivée à Naples en 2022 ?",
+    [
+      "Tottenham",
+      "Dinamo Batoumi",
+      "Rennes",
+      "Aston Villa"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Khvicha Kvaratskhelia en provenance de Dinamo Batoumi en 2022 ?",
+    [
+      "Naples",
+      "Everton",
+      "Lille",
+      "Shakhtar Donetsk"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Kim Min-jae lors de son arrivée à Naples en 2022 ?",
+    [
+      "Tottenham",
+      "Bayern Munich",
+      "Séville",
+      "Fenerbahçe"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Kim Min-jae en provenance de Fenerbahçe en 2022 ?",
+    [
+      "Las Palmas",
+      "Naples",
+      "Arsenal",
+      "Monaco"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Son Heung-min lors de son arrivée à Tottenham en 2015 ?",
+    [
+      "Atlético Madrid",
+      "Juventus",
+      "Bayer Leverkusen",
+      "Leeds"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Son Heung-min en provenance de Bayer Leverkusen en 2015 ?",
+    [
+      "Liverpool",
+      "Benfica",
+      "Tottenham",
+      "RB Leipzig"
+    ],
+    2,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait Richarlison lors de son arrivée à Tottenham en 2022 ?",
+    [
+      "Juventus",
+      "Leicester",
+      "Naples",
+      "Everton"
+    ],
+    3,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté Richarlison en provenance de Everton en 2022 ?",
+    [
+      "Tottenham",
+      "Benfica",
+      "Dortmund",
+      "Séville"
+    ],
+    0,
+    "Mercato"
+  ],
+  [
+    2,
+    "De quel club venait James Maddison lors de son arrivée à Tottenham en 2023 ?",
+    [
+      "Atlético Madrid",
+      "Leicester",
+      "AS Rome",
+      "Manchester City"
+    ],
+    1,
+    "Mercato"
+  ],
+  [
+    2,
+    "Quel club a recruté James Maddison en provenance de Leicester en 2023 ?",
+    [
+      "Tottenham",
+      "Mönchengladbach",
+      "Séville",
+      "Liverpool"
+    ],
+    0,
+    "Mercato"
+  ]
 ]
